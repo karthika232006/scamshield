@@ -1,0 +1,98 @@
+[
+  {
+    "id": 9,
+    "scam_type": "Digital Arrest / Fake Police",
+    "example_message": "This is CBI officer. A parcel in your name contains illegal items. You are under digital arrest. Stay on video call and transfer money to verify your account.",
+    "red_flags": ["Claims to be police, CBI or customs", "Says you are under digital arrest", "Demands money transfer to prove innocence"],
+    "what_to_do": "No agency arrests anyone over a video call or takes money to verify. Hang up, do not transfer money, and call 1930 or report on cybercrime.gov.in.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 10,
+    "scam_type": "Fake Customer Care",
+    "example_message": "Your bank refund is pending. Call our support number and install AnyDesk so our agent can help you process it.",
+    "red_flags": ["Asks you to install a remote access app", "Support number came from a message or a search result", "Refund you did not ask for"],
+    "what_to_do": "Never install remote apps for a stranger. Get customer care numbers only from the official website or the back of your card.",
+    "source": "RBI awareness"
+  },
+  {
+    "id": 11,
+    "scam_type": "Income Tax Refund",
+    "example_message": "Income Tax Department: your refund of Rs 15,490 is approved. Submit your bank details at the link to receive it today.",
+    "red_flags": ["Refund you did not expect", "Asks for bank details through a link", "Fake government look"],
+    "what_to_do": "The Income Tax Department never asks for bank or card details by SMS. Check refunds only on the official e-filing portal.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 12,
+    "scam_type": "QR Code / Fake Buyer",
+    "example_message": "I want to buy your item on OLX. I will pay in advance. Scan this QR code to receive the payment.",
+    "red_flags": ["Buyer asks you to scan a QR code to receive money", "Scanning a QR or entering a PIN sends money out", "Pressure to complete quickly"],
+    "what_to_do": "You never need to scan a QR code or enter your UPI PIN to receive money. Block the buyer and report on 1930.",
+    "source": "NPCI UPI safety tips"
+  },
+  {
+    "id": 13,
+    "scam_type": "SIM Block Threat",
+    "example_message": "Your SIM card will be blocked in 2 hours as per TRAI rules. Call this number now to complete verification.",
+    "red_flags": ["Threatens to block your SIM", "Short deadline", "Asks you to call an unknown number"],
+    "what_to_do": "Do not call back. Check your SIM status only with your official operator app or store.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 14,
+    "scam_type": "Government Subsidy",
+    "example_message": "Your LPG gas subsidy of Rs 2000 is pending. Update your bank details at the link to receive it.",
+    "red_flags": ["Unexpected subsidy", "Asks for bank details on a link", "Not an official government website"],
+    "what_to_do": "Check subsidies only on official government portals or with your gas agency. Never enter bank details on a link from a message.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 15,
+    "scam_type": "Credit Card Reward Points",
+    "example_message": "Your HDFC reward points worth Rs 9,800 expire today. Download the app from this link to redeem them now.",
+    "red_flags": ["Points expiring today", "Asks you to install an app from a link", "App is not from the official store"],
+    "what_to_do": "Redeem rewards only in your bank's official app or website. Never install an APK sent in a message.",
+    "source": "RBI awareness"
+  },
+  {
+    "id": 16,
+    "scam_type": "Romance / Gift Scam",
+    "example_message": "I am a doctor working abroad and I sent you an expensive gift. Pay the customs clearance fee of Rs 18,000 so it can be delivered.",
+    "red_flags": ["Stranger you met online", "Gift that needs a fee from you", "Emotional trust building"],
+    "what_to_do": "Do not send money to people you have not met in person. Block them and report on cybercrime.gov.in.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 17,
+    "scam_type": "Fake KYC / Bank",
+    "example_message": "அன்புள்ள வாடிக்கையாளரே, உங்கள் வங்கி கணக்கு இன்று முடக்கப்படும். உடனே KYC புதுப்பிக்க இந்த இணைப்பை கிளிக் செய்யவும்.",
+    "red_flags": ["Account blocked today", "KYC update through a link", "Urgency"],
+    "what_to_do": "Do not click the link. Contact your bank using the number on your card or the official app. Report at cybercrime.gov.in.",
+    "source": "RBI awareness / cybercrime advisory"
+  },
+  {
+    "id": 18,
+    "scam_type": "UPI Refund",
+    "example_message": "Sir, thavaraga ungal GPay-ku panam anuppitten. Collect request-ai accept pannunga, panam thirumbi vandhudum.",
+    "red_flags": ["Asks you to accept a collect request", "Claims money was sent by mistake", "Emotional pressure"],
+    "what_to_do": "Never approve unknown collect requests or enter your UPI PIN to receive money. Block the sender and report on 1930.",
+    "source": "NPCI UPI safety tips"
+  },
+  {
+    "id": 19,
+    "scam_type": "Lottery / Prize",
+    "example_message": "வாழ்த்துகள்! நீங்கள் ரூ.50 லட்சம் பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற ரூ.3000 கட்டணம் செலுத்தவும்.",
+    "red_flags": ["Prize you never entered", "Fee to claim it", "Large amount"],
+    "what_to_do": "Real prizes never ask for money upfront. Ignore, block the sender, and report on cybercrime.gov.in.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 20,
+    "scam_type": "Electricity Bill",
+    "example_message": "மின் கட்டணம் செலுத்தாததால் இன்று இரவு உங்கள் மின் இணைப்பு துண்டிக்கப்படும். உடனே இந்த எண்ணை அழைக்கவும்.",
+    "red_flags": ["Disconnection tonight", "Call a personal number", "Pressure to act fast"],
+    "what_to_do": "Check your bill only on the official electricity board website or app. Never install apps or share OTP.",
+    "source": "Cybercrime advisory"
+  }
+]

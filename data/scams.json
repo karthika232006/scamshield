@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "scam_type": "Fake KYC / Bank",
+    "example_message": "Dear customer, your SBI account will be blocked today. Update your KYC immediately: http://sbi-kyc-update.xyz",
+    "red_flags": ["Creates urgency (blocked today)", "Link is not the official bank domain", "Banks never ask for KYC through SMS links"],
+    "what_to_do": "Do not click the link. Contact your bank using the number on your card or the official app. Report at cybercrime.gov.in.",
+    "source": "RBI awareness / cybercrime advisory"
+  },
+  {
+    "id": 2,
+    "scam_type": "UPI Refund",
+    "example_message": "Sir, I sent Rs 5000 to your UPI by mistake. Please approve the collect request to return it.",
+    "red_flags": ["Asks you to approve a collect request", "Approving a request takes money out, it never brings money in", "Emotional pressure to act fast"],
+    "what_to_do": "Never approve unknown collect requests or enter your UPI PIN to receive money. Block the sender and report on 1930.",
+    "source": "NPCI UPI safety tips"
+  },
+  {
+    "id": 3,
+    "scam_type": "Fake Job Offer",
+    "example_message": "Congratulations! You are selected for a work-from-home job. Earn Rs 3000 daily. Pay Rs 999 registration fee to confirm.",
+    "red_flags": ["Asks for a fee before the job", "Unrealistic daily earnings", "No interview or official company email"],
+    "what_to_do": "Genuine companies never charge a fee for hiring. Do not pay. Verify the company on its official website and report the number.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 4,
+    "scam_type": "Fake Parcel / Courier",
+    "example_message": "Your parcel is held at customs. Pay Rs 49 delivery fee here to release it: http://india-post-track.xyz",
+    "red_flags": ["Unexpected parcel you never ordered", "Small fee asked through a link", "Fake courier website"],
+    "what_to_do": "Do not pay or click. Track parcels only on the official courier app or website. Report on 1930.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 5,
+    "scam_type": "Lottery / Prize",
+    "example_message": "Congratulations! You won Rs 25 lakh in the KBC lucky draw. Send Rs 5000 processing fee to claim your prize.",
+    "red_flags": ["You never entered a contest", "Asks for a fee to release the prize", "Uses a famous brand name"],
+    "what_to_do": "Real prizes never ask for money upfront. Ignore, block the sender, and report on cybercrime.gov.in.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 6,
+    "scam_type": "Electricity Bill",
+    "example_message": "Dear consumer, your electricity will be disconnected tonight due to unpaid bill. Call 98XXXXXX10 immediately.",
+    "red_flags": ["Threatens disconnection tonight", "Asks you to call a personal mobile number", "Pressure to pay fast"],
+    "what_to_do": "Check your bill only on the official electricity board website or app. Never install apps or share OTP.",
+    "source": "Cybercrime advisory"
+  },
+  {
+    "id": 7,
+    "scam_type": "Loan App Harassment",
+    "example_message": "Instant loan of Rs 50,000 with no documents. Download our app and approve all permissions to get money in 5 minutes.",
+    "red_flags": ["No documents required", "Asks for access to contacts and photos", "Unknown app outside official stores"],
+    "what_to_do": "Use only RBI-registered lenders. Never give contact or gallery permissions. Report harassment on 1930.",
+    "source": "RBI awareness"
+  },
+  {
+    "id": 8,
+    "scam_type": "Investment / Crypto",
+    "example_message": "Join our VIP Telegram group. Invest Rs 10,000 today and get guaranteed 3x returns in 7 days.",
+    "red_flags": ["Guaranteed returns", "Very short time for profit", "Moves you to Telegram or WhatsApp groups"],
+    "what_to_do": "No legal investment guarantees returns. Check SEBI registration before investing. Report on cybercrime.gov.in.",
+    "source": "SEBI investor advisory"
+  }
+]
